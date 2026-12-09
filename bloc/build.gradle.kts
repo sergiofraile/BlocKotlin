@@ -70,7 +70,7 @@ mavenPublishing {
     coordinates(
         groupId    = "io.github.sergiofraile",
         artifactId = "bloc",
-        version    = "1.1.2",
+        version    = "1.2.0",
     )
 
     pom {

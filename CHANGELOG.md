@@ -9,11 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] — 2026-12-09
+
 ### Changed
 
-- Built with Kotlin 2.4.20 (was 2.3.20). Consumers need Kotlin 2.3 or newer to
+- **Consumers must compile against Android API 37 (`compileSdk = 37`).** The
+  library now depends on Compose UI 1.12 (Compose BOM 2026.04.01 → 2026.09.00),
+  whose AAR metadata requires it. `minSdk` stays 26.
+- Built with Kotlin 2.4.21 (was 2.3.20). Consumers need Kotlin 2.3 or newer to
   read the library's metadata.
-- kotlinx-coroutines 1.10.2 → 1.11.0, kotlinx-serialization 1.10.0 → 1.11.0.
+- kotlinx-coroutines 1.10.2 → 1.11.0, kotlinx-serialization 1.10.0 → 1.13.0.
+- Build toolchain: Android Gradle Plugin 9.2.0 → 9.5.3, Gradle 9.5.0 → 9.9.3,
+  binary-compatibility-validator 0.18.1 → 0.18.2, Gradle Maven Publish plugin
+  0.30.0 → 0.37.0. CI uses `actions/setup-java` v6.
+- Sample app: navigation-compose 2.9.8 → 2.10.2, material 1.12.0 → 1.14.0.
+
+No public API changes.
 
 ---
 
@@ -81,7 +92,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Sample app (`:app`) with 7 interactive examples: Counter, Stopwatch, Calculator, Heartbeat, Score Board, Formula One, Lorcana.
 - Apache 2.0 license.
 
-[Unreleased]: https://github.com/sergiofraile/BlocKotlin/compare/v1.1.2...HEAD
+[Unreleased]: https://github.com/sergiofraile/BlocKotlin/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/sergiofraile/BlocKotlin/compare/v1.1.2...v1.2.0
 [1.1.2]: https://github.com/sergiofraile/BlocKotlin/compare/v.1.1.1...v1.1.2
 [1.1.1]: https://github.com/sergiofraile/BlocKotlin/compare/v1.1.0...v.1.1.1
 [1.1.0]: https://github.com/sergiofraile/BlocKotlin/compare/v1.0.0...v1.1.0

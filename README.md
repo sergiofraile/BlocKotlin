@@ -686,14 +686,15 @@ The app uses `ListDetailPaneScaffold` (Material3 Adaptive) for a responsive layo
 
 | Tool | Version |
 |------|---------|
-| Android Studio | Meerkat (2024.3.1+) |
+| Android Studio | A release that supports AGP 9.5 |
 | JDK | 17+ |
-| Kotlin | 2.0.21 |
-| AGP | 9.0.1 |
-| Gradle | 9.2.1 |
+| Kotlin | 2.4.21 (consumers: 2.3 or newer) |
+| AGP | 9.5.3 |
+| Gradle | 9.9.3 |
+| Compile SDK | 37 (also required of consumers) |
 | Min SDK | 26 |
-| Target SDK | 36 |
-| Compose BOM | 2024.12.01 |
+| Target SDK | 36 (sample app) |
+| Compose BOM | 2026.09.00 |
 
 ---
 
@@ -703,11 +704,11 @@ The app uses `ListDetailPaneScaffold` (Material3 Adaptive) for a responsive layo
 
 ```kotlin
 dependencies {
-    implementation("io.github.sergiofraile:bloc:1.1.0")
+    implementation("io.github.sergiofraile:bloc:1.2.0")
 }
 ```
 
-Replace `1.1.0` with the [latest version on Maven Central](https://central.sonatype.com/artifact/io.github.sergiofraile/bloc).
+Replace `1.2.0` with the [latest version on Maven Central](https://central.sonatype.com/artifact/io.github.sergiofraile/bloc).
 
 ### Running the sample app
 

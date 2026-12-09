@@ -15,7 +15,7 @@ iOS/Swift counterpart.
 
 ```kotlin
 dependencies {
-    implementation("io.github.sergiofraile:bloc:1.1.2")
+    implementation("io.github.sergiofraile:bloc:1.2.0")
 }
 ```
 
