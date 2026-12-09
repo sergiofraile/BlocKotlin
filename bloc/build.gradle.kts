@@ -32,7 +32,7 @@ dokka {
 
 android {
     namespace = "dev.bloc"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         minSdk = 26
@@ -64,13 +64,13 @@ dependencies {
 }
 
 mavenPublishing {
-    publishToMavenCentral(com.vanniktech.maven.publish.SonatypeHost.CENTRAL_PORTAL)
+    publishToMavenCentral()
     signAllPublications()
 
     coordinates(
         groupId    = "io.github.sergiofraile",
         artifactId = "bloc",
-        version    = "1.1.2",
+        version    = "1.2.0",
     )
 
     pom {
